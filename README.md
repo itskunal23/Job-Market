@@ -23,7 +23,7 @@ Scores job postings for **ghost-job risk**, so you can tell which listings are l
 
 ## Run it locally
 
-You need Node 20+, Python 3.9+, and free Supabase, Gemini and Tavily accounts. [`SETUP.md`](SETUP.md) walks through each one, including the environment variables the app reads.
+You need Node 20+, Python 3, and free Supabase, Gemini and Tavily accounts. [`SETUP.md`](SETUP.md) walks through each one, including the environment variables the app reads.
 
 ```bash
 npm install
@@ -41,7 +41,6 @@ Load the extension from `chrome://extensions` (Developer mode, "Load unpacked", 
 
 - No tests for the scoring code yet.
 - The scrapers target LinkedIn, Indeed and Glassdoor. Scraping may violate those sites' terms of service; use them at your own risk and for personal research only.
-- Some UI panels show mock data from [`lib/mockData.ts`](lib/mockData.ts) until real reports exist.
 
 ## Contributing
 
