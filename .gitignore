@@ -37,3 +37,13 @@ next-env.d.ts
 # uploads
 /uploads
 uploads/
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+lib/venv/
+
+# local env
+.env
